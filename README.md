@@ -23,4 +23,4 @@ Future and on-going work is to create an interactive interface that questions an
 
 The proposed ontology is intended as a starting point and not a definitive grounding.  Of course there are going to be lacacuna and differences of emphasis on values descriptions and hierarchies. I encourage adapting this to your own needs, and am very open to discussion. Dialog has been the medium for ethics from time immemorial.  Let me know what you think!
 
-Look for actionable public content starting January 2027.  
+Look for actionable public content in early 2027.  
